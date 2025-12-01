@@ -21,7 +21,12 @@
  GND    -   GND
  EN     -   3.3V
  OUT    -   ADC_CH2
-
+DS3231 - ESP32-C6-DEV
+------------------------
+VCC   -   3.3V
+GND   -   GND
+SDA   -   SDA
+SCL   -   SCL 
  */
 
 #include <WiFi.h>
@@ -46,8 +51,6 @@ DHT dht(DHTPIN, DHTTYPE);
 // WiFi credentials
 const char* ssid = "ESP32C6-Monitor";
 const char* password = "12345678";
-//const char* ssid = "Galaxy M2147B1";
-//const char* password = "kavimukilan";
 
 WebServer server(80);
 
